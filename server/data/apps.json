@@ -4581,5 +4581,59 @@
         "elementURL": "https://www.radioport.app/"
       }
     ]
+  },
+  {
+    "appName": "Podcaster",
+    "appType": [
+      "podcast player",
+      "app",
+      "open source"
+    ],
+    "appUrl": "https://sc137.github.io/Podcaster-by-Muse/",
+    "appIconUrl": "podcaster.png",
+    "platforms": [
+      "Web",
+      "Mobile",
+      "iOS",
+      "Android",
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "Soundbite",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "Live",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://sc137.github.io/Podcaster-by-Muse/"
+      }
+    ],
+    "tagLine": "Free open-source podcast player that runs in your browser and installs as a PWA. No account, local data, offline downloads, OPML import/export. By Sable Cantus."
   }
 ]
