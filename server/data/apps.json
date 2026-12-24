@@ -4583,14 +4583,14 @@
     ]
   },
   {
-    "appName": "Podcast Player by Muse",
+    "appName": "Podcaster",
     "appType": [
       "podcast player",
       "app",
       "open source"
     ],
     "appUrl": "https://sc137.github.io/Podcaster-by-Muse/",
-    "appIconUrl": "podcastplayerbyclaude.png",
+    "appIconUrl": "podcaster.png",
     "platforms": [
       "Web",
       "Mobile",
